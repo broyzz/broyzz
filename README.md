@@ -2,11 +2,13 @@
 
 **Desenvolvedor Python Sênior | Backend, RPA e agentes de IA | Tech Lead**
 
+🟢 **Disponível para vagas de Desenvolvedor Python, RPA e IA e Tech Lead**
+
 Sou especialista em backend com Python, RPA com Python e agentes de IA. Trabalho com desenvolvimento há 9 anos, pelo menos 3 deles como tech lead: conduzo o time, dou mentoria e ajudo a encontrar soluções para problemas técnicos.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-fale_comigo-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/rpa-developer-bruno-oliveira-marques/)
 
-> **In English:** Senior Python developer and tech lead, specialized in Python backend, Python RPA and AI agents. 9 years in software development, at least 3 of them leading teams, mentoring developers and supporting technical decisions. Each AI project below has an English summary in its README.
+> **In English:** Open to work. Senior Python developer and tech lead, specialized in Python backend, Python RPA and AI agents. 9 years in software development, at least 3 of them leading teams, mentoring developers and supporting technical decisions. Each AI project below has an English summary in its README.
 
 ## O que eu faço
 
