@@ -1,18 +1,19 @@
 # Bruno Oliveira Marques
 
-**Desenvolvedor Python Sênior | RPA e agentes de IA | Liderança técnica**
+**Desenvolvedor Python Sênior | Backend, RPA e agentes de IA | Tech Lead**
 
-Automatizo processos críticos com Python e desenvolvo agentes de IA que executam tarefas com regras, testes e aprovação humana. São cerca de 8 anos em tecnologia, mais de 4 deles dedicados a RPA com Python, no setor financeiro e em ambientes com SAP, TOTVS e WMS.
+Sou especialista em backend com Python, RPA com Python e agentes de IA. Trabalho com desenvolvimento há 9 anos, pelo menos 3 deles como tech lead: conduzo o time, dou mentoria e ajudo a encontrar soluções para problemas técnicos.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-fale_comigo-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/rpa-developer-bruno-oliveira-marques/)
 
-> **In English:** Senior Python developer focused on RPA and AI agents, with technical leadership experience. About 8 years in tech, including 4+ years building Python automations for banking and ERP/WMS environments. Each AI project below has an English summary in its README.
+> **In English:** Senior Python developer and tech lead, specialized in Python backend, Python RPA and AI agents. 9 years in software development, at least 3 of them leading teams, mentoring developers and supporting technical decisions. Each AI project below has an English summary in its README.
 
 ## O que eu faço
 
+- **Backend com Python:** APIs, integrações entre sistemas, bancos de dados, filas e processamento em segundo plano.
 - **RPA com Python:** automações de ponta a ponta em sistemas web, desktop e APIs, com tratamento de falhas, logs e baixa manutenção.
 - **Agentes de IA:** RAG, uso de ferramentas, fluxos com vários agentes, servidores MCP e avaliação de qualidade.
-- **Liderança técnica:** mentoria, apoio à entrada de novos desenvolvedores, criação de padrões e workshops de automação.
+- **Liderança técnica:** gestão e apoio ao time, mentoria, definição de soluções e padrões, entrada de novos desenvolvedores e workshops.
 
 ## Projetos em destaque
 
@@ -24,10 +25,6 @@ Automatizo processos críticos com Python e desenvolvo agentes de IA que executa
 | **[Detetive de Dados](https://github.com/broyzz/detetive-de-dados)** | Investiga por que a receita caiu, escrevendo SQL e provando a causa com os dados | DuckDB, MCP |
 | **[Consulta Legal](https://github.com/broyzz/consulta-legal)** | Busca respostas no CDC e na CLT; o artigo certo aparece entre os 5 primeiros em 87,5% de 40 perguntas | pgvector, busca híbrida, reranking |
 | **[MCP Brasil](https://github.com/broyzz/mcp-brasil)** | Permite que assistentes de IA consultem CNPJ, CEP, bancos e feriados | MCP, BrasilAPI |
-
-[![Página em que uma pessoa aprova o conserto proposto pelo robô](https://raw.githubusercontent.com/broyzz/rpa-autocorrecao/main/docs/imagens/aprovacao.png)](https://github.com/broyzz/rpa-autocorrecao)
-
-*Aprovação de um conserto no projeto RPA que se conserta, com dados fictícios e modelo simulado.*
 
 **A ideia comum a esses projetos:** a IA interpreta e sugere, e o código controla permissões, valores e aprovações. Todos têm testes automáticos no GitHub Actions. Cada README informa o que foi medido, o que usou modelo simulado e quais são as limitações.
 
@@ -53,7 +50,7 @@ Automatizo processos críticos com Python e desenvolvo agentes de IA que executa
 
 | Período | Empresa | Cargo |
 |---|---|---|
-| fev/2026 - atual | btime | RPA Senior Developer |
+| fev/2026 - jul/2026 | btime | Desenvolvedor Python e IA Sênior / Tech Lead |
 | ago/2022 - jan/2026 | Santander Brasil | Technology and Operations Analyst / RPA Developer |
 | abr/2022 - ago/2022 | Foxtime Recursos Humanos | Desenvolvedor RPA - Data |
 
@@ -61,7 +58,16 @@ No Santander, atuei em automações estratégicas para clientes internos, princi
 
 ## Tecnologias
 
-- **Python e dados:** FastAPI, Pydantic, Pandas, SQL, PostgreSQL, DuckDB
-- **IA:** LangGraph, Pydantic AI, RAG, MCP, busca vetorial, avaliação de agentes
-- **RPA:** Selenium, Playwright, AutoIt, VBA, Power Platform, Qlik, SAP, TOTVS
-- **Engenharia:** Clean Architecture, SOLID, pytest, GitHub Actions, Docker
+| Área | Ferramentas |
+|---|---|
+| **Backend Python** | FastAPI, Django, Django REST Framework, Flask, Pydantic, SQLAlchemy, Alembic, asyncio, HTTPX, Requests, Celery, Dramatiq, REST, GraphQL, WebSockets |
+| **RPA com Python** | Selenium, Playwright, BotCity, Robot Framework, PyAutoGUI, pywinauto, AutoIt, Beautiful Soup, Scrapy, OpenCV, Tesseract OCR, openpyxl, pdfplumber |
+| **Agentes de IA** | LangGraph, LangChain, Pydantic AI, CrewAI, AutoGen, LlamaIndex, MCP, uso de ferramentas, múltiplos agentes, memória, aprovação humana |
+| **Modelos de IA** | OpenAI, Claude, Gemini, Ollama, Hugging Face, saídas estruturadas, engenharia de prompt |
+| **RAG e busca** | Embeddings, busca híbrida, BM25, reranking, pgvector, Chroma, FAISS, Qdrant, Pinecone |
+| **Avaliação e monitoramento** | Ragas, DeepEval, Langfuse, LangSmith, OpenTelemetry |
+| **Dados e machine learning** | Pandas, NumPy, Polars, DuckDB, scikit-learn, PyTorch, Streamlit, Jupyter |
+| **Bancos e filas** | PostgreSQL, MySQL, SQL Server, Oracle, SQLite, MongoDB, Redis, RabbitMQ, Kafka |
+| **Qualidade e entrega** | pytest, Ruff, mypy, uv, Poetry, Git, GitHub Actions, Docker, Linux, Clean Architecture, SOLID |
+| **Nuvem** | AWS, Azure, Google Cloud |
+| **Também já usei** | SAP, TOTVS, Power Platform, Qlik, VBA |
