@@ -26,7 +26,7 @@ Sou especialista em backend com Python, RPA com Python e agentes de IA. Trabalho
 | **[Contas a Pagar com Agentes](https://github.com/broyzz/contas-a-pagar-agentes)** | Seis agentes conferem a nota do fornecedor e decidem pagar, corrigir, escalar ou bloquear | Pydantic AI, RAG |
 | **[Suporte Autônomo](https://github.com/broyzz/suporte-autonomo)** | Resolve chamados de TI: acha o procedimento, executa a correção e confere se funcionou | LangGraph, RAG corretivo |
 | **[Detetive de Dados](https://github.com/broyzz/detetive-de-dados)** | Investiga por que a receita caiu, escrevendo SQL e provando a causa com os dados | DuckDB, MCP |
-| **[Consulta Legal](https://github.com/broyzz/consulta-legal)** | Busca respostas no CDC e na CLT; o artigo certo aparece entre os 5 primeiros em 87,5% de 40 perguntas | pgvector, busca híbrida, reranking |
+| **[Consulta Legal](https://github.com/broyzz/consulta-legal)** | Busca respostas no CDC e na CLT; o artigo certo aparece entre os 5 primeiros em 85% de 40 perguntas | pgvector, busca híbrida, reranking |
 | **[MCP Brasil](https://github.com/broyzz/mcp-brasil)** | Permite que assistentes de IA consultem CNPJ, CEP, bancos e feriados | MCP, BrasilAPI |
 
 **A ideia comum a esses projetos:** a IA interpreta e sugere, e o código controla permissões, valores e aprovações. Todos têm testes automáticos no GitHub Actions. Cada README informa o que foi medido, o que usou modelo simulado e quais são as limitações.
