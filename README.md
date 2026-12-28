@@ -22,6 +22,7 @@ Sou especialista em backend com Python, RPA com Python e agentes de IA. Trabalho
 | Projeto | O que faz | Tecnologias |
 |---|---|---|
 | **[RPA que se conserta](https://github.com/broyzz/rpa-autocorrecao)** | O site mudou e o robô parou? Ele investiga a falha, testa um conserto e pede aprovação | Playwright, LangGraph, PostgreSQL |
+| **[Orquestrador de RPA](https://github.com/broyzz/orquestrador-rpa)** | Distribui tarefas entre robôs, recupera as que travam e registra quem fez o quê | FastAPI, PostgreSQL, JWT, Prometheus |
 | **[Contas a Pagar com Agentes](https://github.com/broyzz/contas-a-pagar-agentes)** | Seis agentes conferem a nota do fornecedor e decidem pagar, corrigir, escalar ou bloquear | Pydantic AI, RAG |
 | **[Suporte Autônomo](https://github.com/broyzz/suporte-autonomo)** | Resolve chamados de TI: acha o procedimento, executa a correção e confere se funcionou | LangGraph, RAG corretivo |
 | **[Detetive de Dados](https://github.com/broyzz/detetive-de-dados)** | Investiga por que a receita caiu, escrevendo SQL e provando a causa com os dados | DuckDB, MCP |
@@ -41,10 +42,15 @@ Sou especialista em backend com Python, RPA com Python e agentes de IA. Trabalho
 
 **RPA**
 
+- [Leitor de Boletos](https://github.com/broyzz/leitor-de-boletos): lê PDF e imagem com OCR local e confere os dígitos antes de aprovar
 - [rpa-core-lib](https://github.com/broyzz/rpa-core-lib): biblioteca para padronizar automações web com Selenium
 - [rpa_logger](https://github.com/broyzz/rpa_logger): registro de etapas e erros dos robôs em texto e JSONL
 - [rpa-news-scraping-comparison](https://github.com/broyzz/rpa-news-scraping-comparison): coleta de notícias por scraping e por API, com Clean Architecture
 - [rpa_example_autoit](https://github.com/broyzz/rpa_example_autoit): automação de janelas do Windows com Python e AutoIt
+
+**Liderança técnica**
+
+- [Kit de Tech Lead](https://github.com/broyzz/kit-tech-lead): métricas de entrega do time, modelos de ADR, RFC e incidente, e guias de revisão e mentoria
 
 </details>
 
