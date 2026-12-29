@@ -2,13 +2,15 @@
 
 **Desenvolvedor Python Sênior | Backend, RPA e agentes de IA | Tech Lead**
 
+💬 **Meu portfólio: [portfolio-bruno-sage.vercel.app](https://portfolio-bruno-sage.vercel.app)**. Pergunte sobre a minha experiência: a IA responde e mostra a fonte.
+
 🟢 **Disponível para vagas de Desenvolvedor Python, RPA e IA e Tech Lead**
 
 Sou especialista em backend com Python, RPA com Python e agentes de IA. Trabalho com desenvolvimento há 9 anos, pelo menos 3 deles como tech lead: conduzo o time, dou mentoria e ajudo a encontrar soluções para problemas técnicos.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-fale_comigo-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/rpa-developer-bruno-oliveira-marques/)
 
-> **In English:** Open to work. Senior Python developer and tech lead, specialized in Python backend, Python RPA and AI agents. 9 years in software development, at least 3 of them leading teams, mentoring developers and supporting technical decisions. Each AI project below has an English summary in its README.
+> **In English:** [Ask my portfolio's AI about my experience](https://portfolio-bruno-sage.vercel.app/en). Open to work. Senior Python developer and tech lead, specialized in Python backend, Python RPA and AI agents. 9 years in software development, at least 3 of them leading teams, mentoring developers and supporting technical decisions. Each AI project below has an English summary in its README.
 
 ## O que eu faço
 
@@ -21,6 +23,7 @@ Sou especialista em backend com Python, RPA com Python e agentes de IA. Trabalho
 
 | Projeto | O que faz | Tecnologias |
 |---|---|---|
+| **[Portfólio com IA](https://github.com/broyzz/portfolio-bruno)** | Responde a recrutadores só o que consegue provar e avisa quando não sabe ([abrir o site](https://portfolio-bruno-sage.vercel.app)) | FastAPI, React, Gemini, PostgreSQL |
 | **[RPA que se conserta](https://github.com/broyzz/rpa-autocorrecao)** | O site mudou e o robô parou? Ele investiga a falha, testa um conserto e pede aprovação | Playwright, LangGraph, PostgreSQL |
 | **[Orquestrador de RPA](https://github.com/broyzz/orquestrador-rpa)** | Distribui tarefas entre robôs, recupera as que travam e registra quem fez o quê | FastAPI, PostgreSQL, JWT, Prometheus |
 | **[Contas a Pagar com Agentes](https://github.com/broyzz/contas-a-pagar-agentes)** | Seis agentes conferem a nota do fornecedor e decidem pagar, corrigir, escalar ou bloquear | Pydantic AI, RAG |
